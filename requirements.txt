@@ -7,3 +7,5 @@ matplotlib==3.10.6
 scikit-learn==1.7.2
 streamlit>=1.58,<2.0
 joblib>=1.4,<2.0
+openpyxl==3.1.5
+rdkit==2026.9.3

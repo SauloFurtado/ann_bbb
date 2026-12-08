@@ -1,0 +1,183 @@
+Molecule,Smiles Notations,Remarks,Observed LogBB,Cerius2,CSBBB,PreADME,ANN Model
+"1,1,1-Trichloroethane",C(C)(Cl)(Cl)Cl,Test,0.4,0.474,-0.7,0.3,0.361277
+"1,1,1-Trifluoro-2-chloroethane",C(F)(F)(F)CCl,Test,0.08,0.419,0.25,0.245,0.0532492
+"1,2,3,4-Tetrahydroquinoline",N1CCCC2C=CC=CC1=2,Training,0.65,0.314,0.17,0.202,0.392073
+1-Hydroxymidazolam,C1NC(C)(O)N2C3C(C(C4C(F)=CC=CC=4)=NCC=12)=CC(Cl)=CC=3,Training,-0.07,0.313,-0.66,0.205,0.0966114
+1-Propanol,C(O)CC,Training,-0.16,-0.324,-0.03,0.051,-0.1885
+"2,2-Dimethylbutane",CC(C)(C)CC,Test,1.04,0.667,0.6,0.582,0.701787
+2-Methylpentane,CC(C)CCC,Test,0.97,0.744,0.69,0.922,0.853809
+2-Methylpropanol,C(O)C(C)C,Training,-0.17,-0.225,0.04,0.084,-0.168548
+2-Propanol,CC(C)O,Test,-0.15,-0.369,0,0.037,-0.189251
+3-Methylhexane,CCC(C)CCC,Test,0.9,0.885,0.71,1.045,1.09282
+3-Methylpentane,CCC(C)CC,Test,1.01,0.744,0.7,0.922,0.821441
+4-Hydroxyalprazolam,N12C3=C(C(C4=CC=CC=C4)=NC(O)C1=NN=C2C)C=C(Cl)C=C3,Training,-1.48,-0.055,-0.41,-0.249,-1.16417
+4-Hydroxymidazolam,N12C3=C(C(C4=C(F)C=CC=C4)=NC(O)C1=CN=C2C)C=C(Cl)C=C3,Training,-0.3,0.313,-0.46,0.001,-0.0734203
+9-Hydroxy risperidone,C5CCN2C(C5O)=NC(C)=C(CCN1CCC(C3=NOC4=C3C=CC(F)=C4)CC1)C2=O,Test,-0.67,-0.637,-0.75,1.344,-0.933161
+Acetaminophen,C1(O)=CC=C(NC(C)=O)C=C1,Training,-0.31,-0.741,-0.58,-0.007,-0.189736
+Acetylsalicylic acid,C(=O)(O)C1C(OC(=O)C)=CC=CC=1,Training,-0.5,-0.792,-0.68,-0.463,-0.161802
+Albuterol,C1(CO)=CC(C(O)CNC(C)(C)C)=CC=C1O,Test,-1.03,-1.053,-1.04,-1.648,-1.43677
+Alprazolam,C12C(C(C4=CC=CC=C4)=NCC3N1C(C)=NN=3)=CC(Cl)=CC=2,Training,0.044,0.312,0.21,-0.112,0.236135
+Aminopyrine,C2(=O)C(N(C)C)=C(C)N(C)N2C1=CC=CC=C1,Training,0,-0.161,0.27,0.057,0.278756
+Amitriptyline,C1(=CCCN(C)C)C2=C(CCC3=C1C=CC=C3)C=CC=C2,Training,0.886,1.268,0.81,1.049,0.739125
+Amobarbital,C1(CCC(C)C)(CC)C(=O)NC(=O)NC1=O,Training,0.04,-0.67,-0.33,-0.246,-0.121253
+Amphetamine,C1=CC=CC(CC(C)N)=C1,Training,0.93,-0.068,0.27,-0.077,0.574309
+Antipyrine,C1=CC(N2C(=O)C=C(C)N2C)=CC=C1,Training,-0.097,-0.037,0.2,0.13,0.0310195
+Argon,[Ar],Training,0.03,-100,-0.05,0.015,0.0738473
+Atenolol,C1=C(OCC(O)CNC(C)C)C=CC(CC(N)=O)=C1,Training,-0.87,-1.314,-0.75,-1.054,-0.71374
+Atropine,C3CC2N(C)C3CC(OC(=O)C(CO)C1=CC=CC=C1)C2,Test,-0.06,-0.419,0.16,1.24,-0.145935
+BBcpd10,C2=C(N(C)C)N=CC=C2C1=NNC(N)=N1,Training,-1.17,-1.228,-0.48,-0.322,-0.192712
+BBcpd12 (cimetidine derivative ),C1=CC=C(Br)C(CSCCNC2=C(N(=O)=O)C=CN2)=N1,Test,-0.67,-0.597,-0.83,-0.953,-1.44946
+BBcpd13 (cimetidine derivative ),C1=CC=CC(CSCCNC2=C(N(=O)=O)C=CN2)=N1,Test,-0.66,-0.828,-0.43,-0.667,-0.214481
+BBcpd14 (cimetidine derivative ),C1=CC=CC(CSCCNC2=C(N(=O)=O)C(CC3=CC=CC=C3)=CN2)=N1,Training,-0.12,-0.218,-0.21,-1.584,-0.155098
+BBcpd15 (guanidinothiazole der. ),C1=CC=CC(C2=CSC(N=C(N)N)=N2)=C1,Training,-0.18,-0.754,-0.19,-0.053,-0.114327
+BBcpd16 (guanidinothiazole der.),C1(NC(=O)C)=CC=CC(C2=CSC(N=C(N)N)=N2)=C1,Training,-1.57,-1.502,-0.85,-0.979,-1.53621
+BBcpd17 (ranitidine analog),C1=CC(N(=O)=O)=C(NCCSCC2OC(CN(C)C)=CC=2)N1,Test,-1.12,-0.818,-0.52,-0.22,-1.27823
+BBcpd18 (ranitidine analog),C3=C(NC2NC=CC=2N(=O)=O)C=CC=C3C1=CC=C(N(C)C)O1,Test,-0.27,-0.382,-0.78,0.063,0.347752
+BBcpd19 (ranitidine analog),C1=CC(CN(C)C)=CC(C2=CC=CC(NC3NC=CC3N(=O)=O)=C2)=N1,Training,-0.28,-0.787,-0.62,-1.125,-1.07362
+BBcpd21 (ranitidine analog),C3=CC=C(OCCCNC(=O)C2C=CC=CC=2)C=C3CN1CCCCC1,Training,-0.24,0.326,0.23,0.666,0.168674
+BBcpd22 (ranitidine analog),C2=CC=C(OCCCO)C=C2CN1CCCCC1,Training,-0.02,0.042,0.04,1.383,-0.0481912
+BBcpd23 (ranitidine analog),C3=CC=C(OCCCNC2C=CC=CN=2)C=C3CN1CCCCC1,Training,0.69,0.419,0.32,1.138,0.758979
+BBcpd24 (ranitidine analog),C3=CC=C(OCCCNC2=NC=CS2)C=C3CN1CCCCC1,Training,0.44,0.357,0.38,1.124,-0.138783
+BBcpd26 (ranitidine analog),C4C=CC2=C(C=4)OC(NCCCOC1C=CC=C(CN3CCCCC3)C=1)=N2,Test,0.22,0.43,0.03,0.269,0.290912
+BBcpd57 (guanidinothiazole der. ),C1(N)=CC=CC(C2=CSC(N=C(N)N)=N2)=C1,Test,-1.15,-1.404,-0.55,-0.899,-1.46468
+BBcpd58 (guanidinothiazole der.),C1(NC(NC)=NC#N)=CC=CC(C2=CSC(N=C(N)N)=N2)=C1,Test,-1.54,-100,-1.5,-1.405,-1.03696
+BBcpd60 (ranitidine analog),C1(CC2=CNC(NCCSCC3OC(CN(C)C)=CC=3)=C2N(=O)=O)=CC=CC=C1,Training,-0.73,-0.208,-0.46,0.761,-0.653298
+BCNU,N(C(=O)NCCCl)(N=O)CCCl,Training,-0.52,-0.432,-0.56,-0.666,-0.190665
+Benzene,C1C=CC=CC=1,Training,0.37,0.412,0.42,0.175,0.225171
+"Bishydroxy L-663,581 metabolite",C4C2N(C3=C(C(=O)N4C)C(Cl)=CC=C3)C=NC=2C1N=C(C(C)(CO)CO)ON=1,Training,-1.82,-100,-1.54,-2.069,-1.69648
+Bromocriptine,C4C6C7=C(C=CC=C7NC=6Br)C2C4(H)N(C)CC(C(=O)NC5(C(C)C)C(=O)N3C(O)(O5)C1(H)N(C(=O)C3CC(C)C)CCC1)C=2,Test,-1.1,-100,-1.22,0.163,-0.864491
+Bromperidol,C1(Br)C=CC(C2(O)CCN(CCC(=O)C3C=CC(F)=CC=3)CC2)=CC=1,Training,1.38,0.319,-0.17,1.416,1.04948
+Buspirone,C4C(=O)N(CCCCN2CCN(C3=NC=CC=N3)CC2)C(=O)CC41CCCC1,Training,0.48,-0.43,0.41,1.191,-0.216075
+Butanone,CC(=O)CC,Test,-0.08,-0.253,0.23,0.055,-0.136129
+Caffeine,N1(C)C(=O)N(C)C2=C(C1=O)N(C)C=N2,Test,-0.055,-0.939,0,-0.043,-0.127248
+Carbamazepine,C12N(C(N)=O)C3=C(C=CC=1C=CC=C2)C=CC=C3,Training,-0.14,-0.072,0.02,0.211,0.0147207
+"Carbamazepine-10,11-epoxide",N1(C(=O)N)C2=C(C3C(C4=C1C=CC=C4)O3)C=CC=C2,Test,-0.35,-0.437,0.07,0.053,-1.09634
+Carbon disulphide (CS2),C(=S)=S,Training,0.6,-0.357,0.17,0.193,-0.138409
+Cefotetan,C3(OC)(NC(=O)C4SC(=C(C(=O)N)C(=O)O)S4)C(=O)N2C3SCC(CSC1N(C)N=NN=1)=C2C(=O)O,Training,-1.89,-100,-1.9,-1.005,-1.77749
+CF3CH2Cl,C(F)(F)(F)C(H)(H)Cl,Training,0.08,0.419,0.25,0.245,0.0532492
+CF3CH2OCH=CH2,C(F)(F)(F)C(H)(H)OC=C,Test,0.13,0.058,0.24,0.173,-0.117024
+Chlorpromazine,C3=CC=C2C(=C3)N(CCCN(C)C)C1=C(S2)C=CC(Cl)=C1,Training,1.06,1.205,0.74,0.956,1.22429
+Cimetidine,N(C#N)=C(NCCSCC1N=CNC=1C)NC,Training,-1.42,-1.484,-0.7,-1.332,-0.979202
+Clobazam,C12=C(N(C3=CC=CC=C3)C(=O)CC(=O)N1C)C=C(Cl)C=C2,Training,0.35,0.039,0.1,0.332,0.0502629
+Clonidine,C1CNC(=NC2=C(Cl)C=CC=C2Cl)N1,Test,0.11,-0.011,-0.63,0.16,-0.0756326
+Codeine,C5(OC)=C2C3=C(C=C5)CC1C4(H)C3(C(C(O)C=C4)O2)CCN1C,Test,0.55,-0.312,0.03,0.991,-0.122186
+Cyclohexane,C1CCCCC1,Training,0.92,0.692,0.53,0.628,0.570691
+Cyclopropane,C1CC1,Training,0,-100,0.45,0.138,0.126753
+Desflurane,FC(F)(F)C(H)(F)OC(F)(F)H,Training,0.11,0.396,0.51,0.56,0.296878
+Desipramine,N1(CCCNC)C2=C(CCC3=C1C=CC=C3)C=CC=C2,Test,1.2,0.781,0.53,0.979,1.26984
+Desmethylclobazam,N1(C3=CC=CC=C3)C(=O)CC(=O)NC2=C1C=C(Cl)C=C2,Training,0.36,-0.174,-0.26,0.166,0.0545554
+Desmethyldesipramine,N1(CCCN)C2=C(CCC3=C1C=CC=C3)C=CC=C2,Training,1.06,0.43,0.5,0.924,1.00798
+Desmethyldiazepam,C12C(C3C=CC=CC=3)=NCC(=O)NC=1C=CC(Cl)=C2,Training,0.5,0.107,-0.09,0.223,0.231138
+Desmonomethylpromazine,N1(CCCNC)C2=C(SC3=C1C=CC=C3)C=CC=C2,Test,0.59,0.685,0.7,0.98,0.543424
+Diazepam,C12=C(C(C3=CC=CC=C3)=NCC(=O)N1C)C=C(Cl)C=C2,Test,0.52,0.321,0.26,0.45,0.272629
+Dichloromethane,C(Cl)Cl,Test,-0.11,-100,-0.08,0.097,0.151912
+Didanosine,N1(C3OC(CO)CC3)C2=C(N=C1)C(=O)NC=N2,Training,-1.3,-100,-0.73,-1.43,-1.79617
+Diethylether,O(CC)CC,Test,0,-100,0.45,0.098,-0.130182
+Divinyl ether,O(C=C)C=C,Training,0.11,-100,0.13,0,-0.139918
+Enflurane,C(F)(F)(OC(F)F)C(Cl)F,Training,0.24,0.529,0.33,0.864,0.217565
+Ethanol,C(C)O,Training,-0.16,-100,-0.08,0.011,-0.192742
+Ethylbenzene,C1(CC)C=CC=CC=1,Test,0.197,0.703,0.44,0.61,0.62116
+Etoposide,C52=C(C=C7C(=C5)C(OC6C(O)C(O)C4C(O6)COC(H)(C)O4)C1C(C7C3=CC(OC)=C(O)C(OC)=C3)C(=O)OC1)OCO2,Test,-2,-100,-2,-2.065,-1.79743
+Flunitrazepam,C12C(C3=C(F)C=CC=C3)=NCC(=O)N(C)C=1C=CC(N(=O)=O)=C2,Training,0.06,-0.531,-0.57,0.266,-0.103058
+Fluphenazine,C3=CC=C2C(=C3)N(CCCN4CCN(CCO)CC4)C1=C(S2)C=CC(C(F)(F)F)=C1,Training,1.51,0.729,0.05,1.309,1.37313
+Gentisic acid,C1(C(=O)O)C(O)=CC=C(O)C=1,Test,0.08,-1.114,-1.31,-0.961,-0.192811
+Haloperidol,C1(C(=O)CCCN2CCC(O)(C3=CC=C(Cl)C=C3)CC2)=CC=C(F)C=C1,Training,1.34,0.392,-0.01,1.338,1.08592
+Halothane,C(F)(F)(F)C(Cl)Br,Test,0.35,0.622,0.07,0.015,0.486331
+Heptane,CCCCCCC,Training,0.81,0.948,0.67,0.8,1.21304
+Hexane,CCCCCC,Training,0.8,0.807,0.67,0.967,0.979389
+Hexobarbital,N1(C)C(=O)C(C)(C2=CCCCC2)C(=O)NC1=O,Training,0.1,-0.547,-0.24,0.166,-0.140932
+Hydroxyzine,C1(C(N3CCN(CCOCCO)CC3)C2=CC=CC=C2)=CC=C(Cl)C=C1,Test,0.39,0.341,0.14,0.664,0.475829
+Ibuprofen,C1=C(CC(C)C)C=CC(C(C)C(=O)O)=C1,Training,-0.18,0.358,-0.01,0.265,-0.0763526
+ICI 17148,C1(C)=CN=C(N=C(N)N)S1,Training,-0.04,-1.268,-0.28,-0.207,-0.0955991
+Icotidine,C1C=NC(CCCCNC2=NC(=O)C(CC3C=CC(C)=NC=3)=CN2)=C(OC)C=1,Training,-2,-0.9,-1.33,-1.979,-1.36008
+Imipramine,C12=C(N(CCCN(C)C)C3=C(CC1)C=CC=C3)C=CC=C2,Training,1.06,-100,0.89,0.967,1.30337
+Indinavir,C3C=CC=C5C=3CC(O)C5NC(=O)C(CC4C=CC=CC=4)CC(O)CN1C(C(=O)NC(C)(C)C)CN(CC2C=NC=CC=2)CC1,Training,-0.745,0.711,-0.34,-1.542,-0.818871
+Indomethacin,C32=C(C=C(OC)C=C3)C(CC(=O)O)=C(C)N2C(=O)C1=CC=C(Cl)C=C1,Training,-1.26,0.053,-1.01,-0.621,-0.110194
+Isoflurane,C(F)(F)(F)C(Cl)OC(F)F,Training,0.42,0.488,0.33,0.719,0.484526
+Krypton,[Kr],Training,-0.16,-100,-0.05,0.015,0.106069
+"L-663,581",C4C2N(C3=C(C(=O)N4C)C(Cl)=CC=C3)C=NC=2C1=NOC(C(C)C)=N1,Training,-0.3,-0.489,-0.4,-0.847,-0.131235
+Levodopa,C1(O)=C(O)C=CC(CC(N)C(O)=O)=C1,Training,-0.77,-1.715,-1.64,-0.185,-1.79736
+Levorphanol,C123C4C(CC(C1CCCC2)N(C)CC3)=CC=C(O)C=4,Training,0,0.53,0.29,1.505,0.535276
+Lin_test_35,N4(C)C(=O)C2=C(N3C(C4)=C(C1N=C(C(C)(O)CO)ON=1)N=C3)C=CC=C2Cl,Training,-1.82,-100,-1.65,-1.73,-1.71836
+Lin_train_45,C(F)(F)(F)CC(Br)Cl,Test,0.35,0.533,0.07,0.473,0.422944
+Lin_train_55,C(F)(F)(F)CC(Br)F,Training,0.27,0.441,0.31,0.347,0.242455
+Lupitidine,C1(=O)C(CC3=CN=C(C)C=C3)=CNC(NCCSCC2=CC=C(CN(C)C)O2)=N1,Training,-1.06,-0.871,-0.66,-1.167,-1.05349
+Mepyramine,N(C2=NC=CC=C2)(CC1C=CC(OC)=CC=1)CCN(C)C,Training,0.49,0.375,0.55,0.733,0.517193
+Mesoridazine,N1(CCC3N(C)CCCC3)C4C=C(S(=O)C)C=CC=4SC2=C1C=CC=C2,Training,-0.36,0.842,1.11,0.965,0.063491
+Methamphetamine,C(C1C=CC=CC=1)C(C)NC,Test,0.99,0.282,0.32,1.244,0.297314
+Methane,C,Training,0.04,-100,0.91,0.139,0.0796932
+Methohexital,C1(=O)C(C(C)C#CCC)(CC=C)C(=O)NC(=O)N1C,Training,-0.06,0.293,-0.61,-0.095,-0.125806
+Methotrexate,N3=C(N)C2=C(N=C3N)N=CC(CN(C)C1=CC=C(C(=O)NC(C(=O)O)CCC(=O)O)C=C1)=N2,Training,-1.52,-100,-2,-0.91,-1.52964
+Methoxyflurane,C(F)(F)(C(Cl)Cl)OC,Training,0.25,0.367,0.12,0.514,0.161745
+Methylcyclopentane,C1(C)CCCC1,Test,0.93,0.629,0.55,0.517,0.550714
+Mianserin,C4=CC=C2C(=C4)C1N(C3=C(C2)C=CC=C3)CCN(C)C1,Training,0.99,0.886,0.9,1.21,1.14843
+Midazolam,N12C3=C(C(C4=C(F)C=CC=C4)=NCC1=CN=C2C)C=C(Cl)C=C3,Training,0.36,0.68,0.17,0.09,0.561435
+Mirtazapine,C12=C(CC3=C(C4N1CCN(C)C4)C=CC=C3)C=CC=N2,Training,0.53,0.519,0.73,1.178,0.257097
+"Monohydroxy L-663,581 metabolite",C4C2N(C3=C(C(=O)N4C)C(Cl)=CC=C3)C=NC=2C1N=C(C(C)(C)O)ON=1,Training,-1.34,-1.129,-0.87,-0.951,-1.23029
+Morphine,C1=CC(O)=C2OC3C45C2=C1CC(C4(H)C=CC3O)N(C)CC5,Training,-0.16,-0.57,-0.38,0.067,-0.285008
+m-Xylene,CC1C=C(C)C=CC=1,Training,0.295,0.713,0.42,0.565,0.460076
+N-Desmethylclobazam,N1(C3=CC=CC=C3)C(=O)CC(=O)NC2=C1C=C(Cl)C=C2,Training,0,-0.174,-0.26,0.166,0.0545554
+Neon,[Ne],Test,0.2,-100,-0.05,0.015,0.0709572
+Nevirapine,C34=C(C(C)=CC=N3)NC(=O)C1=C(N4C2CC2)N=CC=C1,Test,0,-0.331,-0.11,0.021,0.0320193
+Nitrogen,N#N,Training,0.03,-0.796,0.04,0.032,-0.133156
+Nitrous oxide,N#NO,Test,0.03,-100,0.03,-0.241,-0.151714
+Nor-1-chlorpromazine,N1(CCCNC)C2=C(SC3=C1C=CC=C3)C=CC(Cl)=C2,Training,1.37,0.89,0.43,0.973,1.05347
+Nor-2-chlorpromazine,N1(CCCN)C2=C(SC3=C1C=CC=C3)C=CC(Cl)=C2,Training,0.97,0.539,0.39,1.081,1.07467
+Northioridazine,N1(CCC4NCCCC4)C2=C(SC3=C1C=CC=C3)C=CC(SC)=C2,Training,0.75,1.144,0.83,0.949,-0.115773
+Norverapamil,C(C2C=C(OC)C(OC)=CC=2)(C#N)(C(C)C)CCCNCCC1C=C(OC)C(OC)=CC=1,Test,-0.64,0.261,-0.86,-1.624,-0.185063
+Oxazepam,N1=C(C3C=CC=CC=3)C2=C(C=CC(Cl)=C2)NC(=O)C1O,Training,0.61,-0.259,-0.69,-0.013,0.458134
+o-Xylene,CC1C(C)=CC=CC=1,Training,0.366,0.713,0.42,0.565,0.457192
+Paraxanthine,N1(C)C=NC2NC(=O)N(C)C(=O)C1=2,Training,0.06,-1.152,-0.34,-0.077,-0.192597
+Pentane,CCCCC,Training,0.76,0.666,0.67,0.785,0.661847
+Pentobarbital,C1(=O)C(C(C)CCC)(CC)C(=O)NC(=O)N1,Training,0.12,-0.67,-0.43,-0.246,-0.121253
+Pergolide,C12C3=C(C4C(N(CCC)CC(CSC)C4)C1)C=CC=C3NC=2,Training,0.3,0.826,0.52,1.453,0.454641
+Phencyclidine,C1(N3CCCCC3)(C2C=CC=CC=2)CCCCC1,Test,0.68,1.195,0.82,1.36,1.30564
+Phenserine,C1=CC=CC(NC(=O)OC4=CC3=C(C=C4)N(C)C2C3(C)CCN2C)=C1,Training,1,0.336,0.41,1.475,0.168033
+Phenylbutazone,C1(CCCC)C(=O)N(C3=CC=CC=C3)N(C2=CC=CC=C2)C1=O,Training,-0.52,0.415,0.55,0.04,0.0789182
+Phenytoin,C1(=O)C(C3=CC=CC=C3)(C2=CC=CC=C2)NC(=O)N1,Training,-0.04,-0.396,-0.11,-0.299,-0.140908
+Physostigmine,C12(C)C(N(C)C3=C1C=C(OC(=O)NC)C=C3)N(C)CC2,Training,0.079,-0.151,0.16,1.379,0.33283
+Primidone,C1(=O)C(CC)(C2=CC=CC=C2)C(=O)NCN1,Training,-0.07,-0.819,-0.41,-0.217,-0.192589
+Promazine,N1(CCCN(C)C)C2=C(SC3=C1C=CC=C3)C=CC=C2,Training,1.23,1,1.25,0.974,0.909413
+Propan-1-ol,C(O)CC,Training,-0.16,-0.324,-0.02,0.051,-0.1885
+Propan-2-ol,CC(C)O,Training,-0.15,-0.369,0.01,0.037,-0.189251
+Propanone,CC(C)=O,Test,-0.15,-100,0.42,-0.003,-0.113552
+Propranolol,C12=C(C=CC=C1OCC(O)CNC(C)C)C=CC=C2,Training,0.64,-0.042,-0.01,1.168,0.480851
+p-Xylene,CC1C=CC(C)=CC=1,Test,0.314,0.713,0.68,0.565,0.460076
+Quinidine,OC(C3N4CCC(H)(C(C=C)C4)C3)C1=C2C=C(OC)C=CC2=NC=C1,Training,-0.46,-0.011,-0.06,1.378,-0.118373
+Ranitidine,C1(CN(C)C)=CC=C(CSCCNC(NC)=CN(=O)=O)O1,Training,-1.23,-1.167,-0.76,0.152,-1.14872
+Risperidone,C52N(CCCC5)C(=O)C(CCN1CCC(C3=NOC4=C3C=CC(F)=C4)CC1)=C(C)N=2,Training,-0.02,-0.064,-0.39,0.979,-0.127964
+Salicylic acid,C(=O)(O)C1C(O)=CC=CC=1,Training,-1.1,-0.71,-0.78,-0.648,-0.192779
+Salicyluric acid,C(=O)(O)CNC(=O)C1C(O)=CC=CC=1,Training,-0.44,-1.477,-1.44,-0.466,-0.202302
+SB-222200,C3=CC=CC=C3C(CC)NC(=O)C1=C(C)C(C4C=CC=CC=4)=NC2C1=CC=CC=2,Training,0.3,1.09,1,0.168,0.42048
+SK&F 93319,C4C=CC2C(C=4)=CC=C(CC1C(=O)N=C(NCCSCC3=CC=C(CN(C)C)O3)NC=1)C=2,Training,-1.3,-0.144,-0.23,-1.574,-1.21694
+SKF101468,C1C=CC2=C(C=1CCN(CCC)CCC)CC(=O)N2,Training,-0.3,0.232,0.3,1.406,-0.0771142
+SKF89124,C1C=C(O)C2=C(C=1CCN(CCC)CCC)CC(=O)N2,Test,-0.06,-0.173,-0.53,0.739,-0.123736
+Sulforidazine,N1(CCC3N(C)CCCC3)C4C=C(S(=O)(=O)C)C=CC=4SC2=C1C=CC=C2,Test,0.18,0.598,1.25,0.962,0.119197
+Sulphur hexafluoride (SF6),S(F)(F)(F)(F)(F)F,Training,0.36,-100,0.57,0.112,0.172474
+Tacrine,C1(N)=C2C(=NC3=C1C=CC=C3)CCCC2,Training,-0.13,0.111,-0.04,0.249,0.088199
+Teflurane,C(F)(F)(F)C(F)Br,Training,0.27,0.53,0.54,0.369,0.301473
+Temelastine,C3(C)=CC(Br)=CN=C3CCCCNC1NC=C(CC2C=NC(C)=CC=2)C(=O)N=1,Training,-1.88,-0.372,-1.37,-2.063,-1.29719
+Tertbutylchlorambucil,C(=O)(OC(C)(C)C)CCCC1C=CC(N(CCCl)CCCl)=CC=1,Training,1,0.941,0.88,0.876,0.631663
+Theobromine,C12=C(C(=O)NC(=O)N1C)N(C)C=N2,Training,-0.28,-1.254,-0.54,-0.077,-0.391423
+Theophylline,C12=C(C(=O)N(C)C(=O)N1C)NC=N2,Test,-0.29,-1.156,-0.56,-0.282,-0.192596
+Thiopental,C1(=O)C(C(C)CCC)(CC)C(=O)N=C(S)N1,Training,-0.14,-0.096,-0.25,0.368,-0.323594
+Thioperamide,C1(C2CCN(C(=S)NC3CCCCC3)CC2)=CNC=N1,Test,-0.16,-0.01,-0.11,-0.053,0.0229261
+Thioridazine,N1(CCC4N(C)CCCC4)C2=C(SC3=C1C=CC=C3)C=CC(SC)=C2,Training,0.24,1.46,1.33,0.917,0.289039
+Tibolone,C12=C(CC(C)C3C4C(C)(C(O)(C#C)CC4)CCC13)CC(=O)CC2,Test,0.4,0.585,0.41,1.258,0.329562
+Tiotidine,CNC(=NC#N)NCCSCC1N=C(N=C(N)N)SC=1,Training,-0.82,-100,-1.22,-1.305,-1.03751
+Toluene,C1(C)C=CC=CC=1,Training,0.37,0.562,0.68,0.331,0.336779
+Triazolam,N12C3=C(C(C4=C(Cl)C=CC=C4)=NCC1=NN=C2C)C=C(Cl)C=C3,Training,0.74,0.517,0.37,0.1,0.499024
+Trichloroethene,C(Cl)(Cl)=CCl,Training,0.34,0.385,0.56,0.215,0.397796
+Trichloromethane,C(Cl)(Cl)Cl,Training,0.29,0.346,0.51,0.186,0.0941526
+Trifluoperazine,C3=CC=C2C(=C3)N(CCCN4CCN(C)CC4)C1=C(S2)C=CC(C(F)(F)F)=C1,Training,1.44,1.225,0.51,0.947,1.26865
+Valproic acid,CCCC(CCC)C(=O)O,Training,-0.22,0.093,-0.06,-0.203,-0.120434
+Verapamil,C1(OC)=C(OC)C=CC(C(CCCN(C)CCC2=CC=C(OC)C(OC)=C2)(C(C)C)C#N)=C1,Training,-0.7,0.576,-0.42,-1.349,-0.113704
+Xenon,[Xe],Training,0.03,-100,-0.05,0.015,0.20835
+Y-G14,C1=CC=CC(CCNC)=N1,Test,-0.42,-0.324,0.12,0.782,-0.192027
+Y-G15,C1=NC(CCN(C)C)=CC=C1,Training,-0.06,-0.009,0.45,1.09,-0.126538
+Y-G16,C1(CCN)=NC=CS1,Training,-0.42,-0.832,0.07,-0.795,-0.170914
+Y-G19,C1=C(C2=CSC(CCN)=N2)C=CC=C1,Training,-0.43,-0.23,0.28,-0.258,-0.136946
+Y-G20,C1C=CN2C(C=1)=NC(CCN)=C2,Training,0.25,-0.712,-0.13,-0.732,-0.11418
+Zidovudine,N1(C2OC(CO)C(N=N=N)C2)C(=O)NC(=O)C(C)=C1,Training,-0.72,-100,-1,-0.7,-1.05205
+Zolantidine,S1C(NCCCOC4C=C(CN3CCCCC3)C=CC=4)=NC2C1=CC=CC=2,Training,0.14,0.903,0.58,0.105,0.102922
+α-Hydroxyalprazolam,N1N=C(CO)N2C3C(C(C4C=CC=CC=4)=NCC=12)=CC(Cl)=CC=3,Training,-1.27,-0.225,-0.46,-0.82,-1.23084
