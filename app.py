@@ -176,7 +176,7 @@ def main():
     metodo = st.radio("Como deseja separar os conjuntos de treino e teste?", [AUTO, DOIS, COLUNA])
 
     def upload(label, key):
-        arquivo = st.file_uploader(label, type=["csv"], key=f"arquivo_{key}")
+        arquivo = st.file_uploader(label, type=["csv"], key=f"arquivo_{key}", max_upload_size=500)
         with st.expander(f"Configurações de leitura: {label}"):
             a, b, c = st.columns(3)
             sep = a.selectbox("Separador", list(SEPARADORES), key=f"sep_{key}")
